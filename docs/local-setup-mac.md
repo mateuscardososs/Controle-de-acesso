@@ -96,7 +96,7 @@ Acesse:
 
 Login inicial:
 
-- Email: `admin@sport.local`
+- Email: `admin@empresa.local`
 - Senha: `TroqueEsta@Senha1`
 
 ## 6. Atalhos opcionais
